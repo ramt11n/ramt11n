@@ -1,6 +1,8 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/editorial/profile-cover-mobile.webp">
-  <img src="assets/editorial/profile-cover.webp" width="100%" alt="Ramtin Neshatvar Ghaleh. Editorial cover with layered amber glass and a copper wire.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/editorial/motion-cover-mobile.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/editorial/motion-cover.webp">
+  <source media="(max-width: 600px)" srcset="assets/editorial/motion-cover-mobile.gif">
+  <img src="assets/editorial/motion-cover.gif" width="100%" alt="Ramtin Neshatvar, software portfolio. An animated stack of circuit boards with moving signals.">
 </picture>
 
 # Ramtin Neshatvar Ghaleh
